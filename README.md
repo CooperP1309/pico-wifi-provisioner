@@ -12,8 +12,8 @@ To build this project, you must have the pico-sdk installed properly.
 IF: You're building from a raspberry Pi (as a PC to develop on) use the following setup script:
 https://raw.githubusercontent.com/raspberrypi/pico-setup/master/pico_setup.sh
 
-IF: You're building from a linux environment see page 32 "Manually Configure your Environment":
-https://pip-assets.raspberrypi.com/categories/610-raspberry-pi-pico/documents/RP-008276-DS-1-getting-started-with-pico.pdf?disposition=inline
+IF: You're building from a linux environment see page 23 "Manually Configure your Environment":
+https://pip-assets.raspberrypi.com/categories/609-microcontroller-boards/documents/RP-008276-DS-5-getting-started-with-pico.pdf
 
 Linux Build Steps (sorry windows users)
 
