@@ -29,7 +29,7 @@ Step 2. Flash the compiled code onto your Pi Pico:
 Step 3. See the output of the device (optional):
 
     When the cp command is done, the device will immediately start executing your code. To see the logging outputs, I use the minicom program like so:
-    'minicom -D /dev/ttyACM0 -b 115200'.
+    'sudo minicom -D /dev/ttyACM0 -b 115200'.
 
     Note: Your pico output might be in a different file in /dev. ttyACM0 is the default assuming nothing else is outputting there. 
     Another Note: minicom is really fidgety to use. I only included this step for someone as clueless as me. If you can't execute commands in minicom, 
